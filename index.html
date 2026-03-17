@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arthur & Cecilia</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="stars" id="stars"></div>
+  <div class="sparkles" id="sparkles"></div>
+  <div class="aurora aurora-1"></div>
+  <div class="aurora aurora-2"></div>
+
+  <main class="slider-wrapper">
+    <section class="slide active" id="slide1">
+      <div class="content hero-content">
+        <p class="small-title fade-item">feito por arthur, para</p>
+        <h1 class="main-title fade-item delay-1">Cecilia</h1>
+        <div class="divider fade-item delay-2"></div>
+        <p class="main-description fade-item delay-3">
+          Eu fiz esse cantinho porque tem coisas que eu sinto por você
+          que não cabem em uma mensagem comum. Então eu quis transformar
+          tudo isso em algo especial, só para você.
+        </p>
+        <button class="magic-btn fade-item delay-4" data-next="slide2">Começar</button>
+      </div>
+      <div class="scroll-indicator">↓</div>
+    </section>
+
+    <section class="slide" id="slide2">
+      <div class="content glass-card">
+        <p class="chapter">capítulo 1</p>
+        <h2>Desde que você entrou na minha vida</h2>
+        <p class="appear-line visible">
+          Tem pessoas que chegam devagar, mas mudam tudo sem nem perceber.
+        </p>
+        <p class="appear-line visible delay-show-1">
+          E para mim, você é assim. Sua presença deixa meus dias mais leves,
+          minhas horas melhores e até os momentos simples mais especiais.
+        </p>
+        <p class="appear-line visible delay-show-2">
+          Com você, as coisas ficam mais bonitas. E acho que isso acontece
+          porque você tem um jeito único de tocar meu coração.
+        </p>
+        <div class="btn-group">
+          <button class="ghost-btn" data-prev="slide1">Voltar</button>
+          <button class="magic-btn" data-next="slide3">Continuar</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide3">
+      <div class="content glass-card">
+        <p class="chapter">capítulo 2</p>
+        <h2>O que eu quero te dizer</h2>
+        <div class="typing-card">
+          <p id="typingText"></p>
+        </div>
+        <div class="btn-group">
+          <button class="ghost-btn" data-prev="slide2">Voltar</button>
+          <button class="magic-btn" data-next="slide4">Abrir a carta</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide4">
+      <div class="content glass-card letter-card">
+        <p class="chapter">capítulo 3</p>
+        <h2>Uma carta para você</h2>
+
+        <div class="letter-paragraphs">
+          <p class="reveal-paragraph">
+            Meu amor,
+          </p>
+
+          <p class="reveal-paragraph">
+            Às vezes eu paro para pensar em como você se tornou alguém tão importante
+            para mim. E quanto mais eu penso, mais eu percebo que você não é só uma
+            pessoa especial — você é alguém que faz meus dias terem mais sentido.
+          </p>
+
+          <p class="reveal-paragraph">
+            Eu gosto do seu jeito, da sua presença, do que eu sinto quando estou com você
+            e até da calma que o meu coração encontra só por saber que você existe.
+            Tem algo em você que me prende de um jeito bonito, leve e verdadeiro.
+          </p>
+
+          <p class="reveal-paragraph">
+            Eu queria que você soubesse que estar com você é especial para mim.
+            Cada momento, cada conversa, cada detalhe vai ficando guardado dentro de mim
+            de um jeito que eu nem consigo explicar direito.
+          </p>
+
+          <p class="reveal-paragraph">
+            Você faz diferença na minha vida. Faz diferença nos meus pensamentos,
+            no meu coração e na forma como eu enxergo muitas coisas.
+            E talvez uma das melhores partes de tudo isso seja justamente poder sentir
+            que tenho você comigo.
+          </p>
+
+          <p class="reveal-paragraph">
+            Eu espero continuar vivendo muitos momentos bonitos ao seu lado,
+            continuar te fazendo sorrir e continuar mostrando, mesmo nos detalhes,
+            o quanto você é importante para mim.
+          </p>
+
+          <p class="reveal-paragraph signature">
+            Com todo meu carinho,<br>
+            Arthur. 💜
+          </p>
+        </div>
+
+        <div class="btn-group">
+          <button class="ghost-btn" data-prev="slide3">Voltar</button>
+          <button class="magic-btn" data-next="slide5">Ver surpresa</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide5">
+      <div class="content glass-card promise-card">
+        <p class="chapter">capítulo 4</p>
+        <h2>Uma promessa minha para você</h2>
+
+        <div class="heart-scene">
+          <div class="heart-outline"></div>
+          <div class="heart-solid"></div>
+        </div>
+
+        <p class="promise-text visible">
+          Eu quero continuar cuidando de você, valorizando você
+          e fazendo você sentir o quanto é especial para mim.
+        </p>
+        <p class="promise-text visible delay-show-1">
+          Quero continuar construindo momentos bonitos ao seu lado,
+          daqueles que parecem simples, mas que ficam guardados para sempre.
+        </p>
+        <p class="promise-text visible delay-show-2 final-highlight">
+          E acima de tudo, quero que você nunca esqueça
+          o tamanho do carinho que eu sinto por você. 💜
+        </p>
+
+        <div class="btn-group">
+          <button class="ghost-btn" data-prev="slide4">Voltar</button>
+          <button class="magic-btn" data-next="slide6">Última cena</button>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" id="slide6">
+      <div class="content final-scene">
+        <div class="final-glow"></div>
+        <p class="small-title fade-item">para você, cecilia</p>
+        <h2 class="final-title fade-item delay-1">Você é muito especial para mim.</h2>
+        <p class="final-description fade-item delay-2">
+          Eu fiz tudo isso porque queria que você sentisse, mesmo que só um pouquinho,
+          o quanto você mexe comigo e o quanto sua presença é importante na minha vida.
+        </p>
+        <p class="final-description strong fade-item delay-3">
+          Obrigado por existir, por ser você, e por fazer meu coração
+          sentir algo tão bonito.
+        </p>
+        <button class="magic-btn fade-item delay-4" id="restartBtn">Ver de novo</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
